@@ -1,0 +1,40 @@
+<div class="course-card" [ngClass]="cardClasses()"  highlighted [highlight]="true" #highlighted="hl" >
+  <h4 class="course-title" [ngStyle]="cardStyles() ">
+    {{ index || 0 + 1 }}
+    {{ course?.description | uppercase}}
+  </h4>
+  <!-- @if (course?.src) {
+    
+  } @else {
+    <img
+      src="https://foundr.com/wp-content/uploads/2021/09/Best-online-course-platforms.png"
+      alt="course image"
+      class="course-img"
+    />
+  } -->
+    
+<ng-content select="app-course-image"></ng-content>
+  <div class="course-description">{{ course?.longDescription }}</div>
+
+  <div class="course-category">
+    @switch(course!.category){
+        @case ("BEGGINERS"){
+            <p class="category">
+                Beginner 
+            </p>
+        }
+        @case("ADVANCED"){
+            <p class="category">
+                Advanced
+            </p>
+        }
+
+        @default{
+            <p class="category">Uknown</p>
+        }
+    }
+
+  </div>
+
+  <button (click)="onCourseViewed()" (dblclick)="highlighted.toggle()">View Course</button>
+</div>

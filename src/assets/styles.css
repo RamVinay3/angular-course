@@ -1,0 +1,4 @@
+course-card.is-first,course-card.is-last{
+   /* padding-top:20px ;*/
+   border-top: 2px solid grey;
+}

@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+input{
+    border: 2px solid green;
+    width:20%;
+    height:7%;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    align-items: center;
+    padding: 10px;
+}
+
+button{
+    background-color: chartreuse;
+    width: 10%;
+    height: 24px;
+    font-weight:bold;
+    color: rgb(8, 105, 26);
+}

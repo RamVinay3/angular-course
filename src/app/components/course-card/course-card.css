@@ -1,0 +1,44 @@
+:host{
+    display: block;
+    background-color: red;
+}
+
+.course-card{
+     box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+     width: 300px; 
+     padding: 20px;
+     background-color: beige;
+}
+
+:host-context(.salmon-theme) .course-card{
+    background-color: salmon;
+}
+
+img{
+    width: 100px;
+   
+}
+
+*{
+    text-align: center;
+}
+
+button{
+    background-color: greenyellow;
+    padding: 5px 10px;
+    border-radius: 1px solid black;
+    margin-top: 10px;
+    font-weight: bold;
+
+}
+
+.course-card.beginner{
+    background-color: lightsalmon;
+}
+
+.category{
+    border: 1px solid green;
+    background-color: rgba(0, 128, 0, 0.646);
+    padding: 2px 4px;
+    display: inline-block;
+}
